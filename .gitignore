@@ -18,6 +18,11 @@ WLSKeyinfo*
 *token*
 service-account*.json
 
+# Two patterns above also hide files that must be committed (starter, 2026-12-12):
+#   *token*  hides tokenizer.py and tokenizer.json; .env.* hides .env.example.
+!*tokeniz*
+!.env.example
+
 # --- data ------------------------------------------------------------------
 # data/raw/ IS committed here, deliberately: every table in it is small, public and
 # written by the authors from the paper and its cited sources (see README, "Data").
