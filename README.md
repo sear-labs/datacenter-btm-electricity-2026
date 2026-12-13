@@ -403,12 +403,12 @@ a correction becomes a new release, and you are credited in its notes and in `CI
 
 ## Contributions
 
-From the published article's author contributions statement:
+The two authors' roles are from the published article's author contributions statement.
 
-Jones Sr.: Conceptualization, Writing – original draft (equal), Writing – review & editing (equal).
-Jones Jr.: Methodology, Validation, Formal analysis, Investigation, Data curation, Visualization,
-Writing – original draft (equal), Writing – review & editing (equal).
-AI tools: Claude Opus 5.5 (Anthropic) — ported the archived notebooks to `src/`, wrote the tests
-and the reproduction check, and implemented the correction from the paper's equations; directed
-and reviewed by Jones Jr.
-Funding: no external funding.
+- Jones Sr.: Conceptualization, Writing – original draft (equal), Writing – review & editing (equal).
+- Jones Jr.: Methodology, Validation, Formal analysis, Investigation, Data curation, Visualization,
+  Writing – original draft (equal), Writing – review & editing (equal).
+- AI tools: Claude Opus 5.5 (Anthropic) — ported the archived notebooks to `src/`, wrote the tests
+  and the reproduction check, and implemented the correction from the paper's equations; directed
+  and reviewed by Jones Jr.
+- Funding: no external funding.

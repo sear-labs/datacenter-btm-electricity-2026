@@ -18,9 +18,9 @@ WLSKeyinfo*
 *token*
 service-account*.json
 
-# Two patterns above also hide files that must be committed (starter, 2026-12-12):
-#   *token*  hides tokenizer.py and tokenizer.json; .env.* hides .env.example.
-!*tokeniz*
+# .env.* above also hides .env.example, the committed list of which variables exist
+# (starter, 2026-12-12). The starter's !*tokeniz* is left out: this repository has no
+# tokenizer files, and placed here it would override every credential pattern above.
 !.env.example
 
 # --- data ------------------------------------------------------------------
