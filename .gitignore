@@ -18,6 +18,11 @@ WLSKeyinfo*
 *token*
 service-account*.json
 
+# .env.* above also hides .env.example, the committed list of which variables exist
+# (starter, 2026-12-12). The starter's !*tokeniz* is left out: this repository has no
+# tokenizer files, and placed here it would override every credential pattern above.
+!.env.example
+
 # --- data ------------------------------------------------------------------
 # data/raw/ IS committed here, deliberately: every table in it is small, public and
 # written by the authors from the paper and its cited sources (see README, "Data").
